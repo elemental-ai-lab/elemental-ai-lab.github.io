@@ -1,4 +1,32 @@
 # Latest first. Use a full date and Markdown links in the text.
+- date: '2026-12-06'
+  text: Members and collaborators of the lab are presenting three main-conference posters, including a spotlight,
+    and five workshop papers at [NeurIPS 2026](https://neurips.cc/Conferences/2026) in Sydney and Paris. Come and say hello!
+  papers:
+  - title: On the Tightness and Computational Tractability of Higher-Dimensional Confidence Sequences
+    url: https://arxiv.org/abs/2610.03727
+    note: spotlight; Sydney, Tue 8 Dec, 10:00 AEDT, poster S1004
+  - title: Re-evaluating Confidence Remasking in Masked Diffusion Language Models
+    url: https://arxiv.org/abs/2606.12232
+    note: Sydney, Wed 9 Dec, 10:00 AEDT, poster S4215
+  - title: Maximin Robust Bayesian Experimental Design
+    url: https://arxiv.org/abs/2603.14094
+    note: Paris, Wed 9 Dec, 11:00 CET, poster P133
+  - title: 'SDECast: Probabilistic Weather Forecasting in Continuous Time with Neural SDEs'
+    url: https://arxiv.org/abs/2610.03313
+    note: AI for Stochastic Dynamics workshop, Sydney, Fri 11 Dec; Sim2Science workshop, Paris, Sat 12 Dec, 16:00 CET
+  - title: 'Gaussian Flow Dynamics: Stochastic Processes with Gaussian Marginal Laws'
+    url: https://neurips.cc/virtual/2026/170271
+    note: AI for Stochastic Dynamics workshop, Sydney, Fri 11 Dec
+  - title: 'Fork-dLLM: Avoiding the Flexibility Trap in Diffusion Language Models'
+    url: https://arxiv.org/abs/2609.39859
+    note: Diffusion Language Models workshop, Sydney, Fri 11 Dec; Beyond Next Token Prediction workshop, Sydney, Sat 12 Dec
+  - title: Faster Density Estimation and Inference-Time Steering for Flow Language Models
+    url: https://neurips.cc/virtual/2026/168619
+    note: Diffusion Language Models workshop, Sydney, Fri 11 Dec; Beyond Next Token Prediction workshop, Sydney, Sat 12 Dec
+  - title: Uncertainty-Aware 3D Position Reconstruction in CZT Drift-Strip Detectors
+    url: https://arxiv.org/abs/2611.02027
+    note: Sim2Science workshop, Paris, Sat 12 Dec, 10:00 CET
 - date: '2026-11-24'
   text: Maria Marchenko received the [Amsterdam AI Thesis Award](https://amsterdamai.com/news/meet-the-winners-of-the-amsterdam-ai-thesis-awards-2026/).
 - date: '2026-11-19'
