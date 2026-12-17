@@ -1,4 +1,12 @@
 # Latest first. Use a full date and Markdown links in the text.
+- date: '2026-12-18'
+  text: Two of our papers, on simulation-free learning of neural SDEs and on diffusion language models, were
+    accepted at [ICLR](https://iclr.cc/Conferences/2027).
+  papers:
+  - title: 'Gaussian Flow Dynamics: Simulation-Free Neural SDE Learning Beyond One-Time Marginals'
+    url: https://arxiv.org/abs/2610.04390
+  - title: 'Fork-dLLM: Avoiding the Flexibility Trap in Diffusion Language Models'
+    url: https://arxiv.org/abs/2609.39859
 - date: '2026-12-11'
   text: '[SDECast](https://arxiv.org/abs/2610.03313) wins the best paper runner up award at the [NeurIPS AI for Stochastic Dynamics](https://eethanshi.github.io/stochastic-dynamics-2026/) workshop.'
 - date: '2026-12-06'
