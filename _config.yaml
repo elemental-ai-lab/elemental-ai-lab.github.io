@@ -33,7 +33,7 @@ move:
 
 pi:
   position_before: Assistant Professor (tenured) of Machine Learning, University of Amsterdam
-  position_after: College of Computing and Data Science, NTU Singapore   # TODO: add the NTU title
+  position_after: Associate Professor (tenured), College of Computing and Data Science, NTU Singapore
 
 group_photo:
   image:        # e.g. /images/group-2027.webp
