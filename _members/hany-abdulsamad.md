@@ -2,7 +2,7 @@
 name: Hany Abdulsamad
 family: Abdulsamad
 role: postdoc
-group: current
+group: alum
 initials: HA
 image: /images/people/hany-abdulsamad.webp
 links:

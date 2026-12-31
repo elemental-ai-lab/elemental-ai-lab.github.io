@@ -1,4 +1,8 @@
 # Latest first. Use a full date and Markdown links in the text.
+- date: '2027-01-01'
+  text: The lab has moved from the [Amsterdam Machine Learning Lab](https://amlab.science.uva.nl/) at the University of
+    Amsterdam to the [College of Computing and Data Science](https://www.ntu.edu.sg/computing) at NTU Singapore, where
+    Christian is now an Associate Professor with tenure.
 - date: '2026-12-18'
   text: Two of our papers, on simulation-free learning of neural SDEs and on diffusion language models, were
     accepted at [ICLR](https://iclr.cc/Conferences/2027).

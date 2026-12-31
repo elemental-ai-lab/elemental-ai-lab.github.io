@@ -65,6 +65,13 @@
   checked: 2026-11-25
 
 - section: postdocs
+  name: Lee Kuan Yew Postdoctoral Fellowship
+  audience: Recent PhDs with at most one previous postdoc
+  summary: A three-year fellowship at NTU. The 2027 research areas include generative AI and machine learning at the College of Computing and Data Science.
+  url: https://www.ntu.edu.sg/research/research-careers/lee-kuan-yew-postdoctoral-fellowship-(lkypdf)
+  deadline: 2027-02-10
+  checked: 2026-11-25
+- section: postdocs
   name: Wallenberg–NTU Presidential Postdoctoral Fellowship
   audience: Within five years of the PhD
   summary: One year at NTU and one year with a WASP research partner in Sweden, in areas that include artificial intelligence.
@@ -84,13 +91,6 @@
   summary: Jointly supported by NTU and Singapore’s National Research Foundation.
   url: https://www.ntu.edu.sg/research/research-careers/ntu-ai-for-x-postdoctoral-fellowship
   deadline: 2026-10-30
-  checked: 2026-11-25
-- section: postdocs
-  name: Lee Kuan Yew Postdoctoral Fellowship
-  audience: Recent PhDs with at most one previous postdoc
-  summary: A three-year fellowship in engineering, science and medicine.
-  url: https://www.ntu.edu.sg/research/research-careers/lee-kuan-yew-postdoctoral-fellowship-(lkypdf)
-  deadline: 2027-02-10
   checked: 2026-11-25
 - section: postdocs
   more: true
